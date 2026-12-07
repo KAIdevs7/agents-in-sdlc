@@ -39,7 +39,7 @@ Tailspin Toys 希望打造一个 **Backer Concierge** 礼宾助手，通过对�
 > 本系列会创建计费的 Azure 资源，包括模型部署和托管智能体。创建资源前，需要检查所选订阅、区域、配额和预估费用。即使在第一个或第二个模块后停止，也应按照[清理说明][cleanup]操作。
 
 1. 要开始本可选系列，请继续学习[准备项目和模型][project-model]，其中包含设置说明。
-2. 如果更想完成核心工作坊，请继续学习[回顾与后续步骤][review]。
+2. 如果更想完成核心工作坊，请继续学习[第 10 课：总结与后续步骤][review]。
 
 ## 清理资源
 
@@ -74,7 +74,7 @@ Tailspin Toys 希望打造一个 **Backer Concierge** 礼宾助手，通过对�
 [project-model]: 1-project-and-model/
 [build-deploy]: 2-build-and-deploy/
 [connect-site]: 3-connect-to-site/
-[review]: ../9-review/
+[review]: ../10-review/
 [cleanup]: #清理资源
 [azure-skills]: https://github.com/microsoft/azure-skills#github-copilot-cli
 [foundry-skill]: https://learn.microsoft.com/azure/foundry/how-to/develop/use-microsoft-foundry-skill?tabs=copilot-cli
